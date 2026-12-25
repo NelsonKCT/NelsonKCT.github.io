@@ -2,236 +2,307 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kuo Chien-Ting · Software Engineer</title>
-  <meta name="description" content="Portfolio of Kuo, Chien-Ting (Nelson): M.S. in AI student at Columbia University (AI Infrastructure), previously full-stack engineer at Garmin APAC B2B.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nelson Kuo, looking for a Summer 2027 software engineering internship</title>
+  <meta name="description" content="M.S. student in AI at Columbia, after a full year as a software engineering intern at Garmin. Looking for a Summer 2027 software engineering internship in backend, platform or AI infrastructure.">
   <link rel="canonical" href="https://nelsonkct.github.io/">
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
-  <link rel="icon" type="image/png" sizes="512x512" href="assets/favicon-512.png">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Kuo Chien-Ting · Software Engineer">
-  <meta property="og:description" content="Software engineer studying AI Infrastructure at Columbia University. Previously shipped production systems at Garmin APAC B2B.">
+  <meta property="og:title" content="Nelson Kuo, looking for a Summer 2027 software engineering internship">
+  <meta property="og:description" content="M.S. student in AI at Columbia. A full year as a software engineering intern at Garmin. Go ahead, press the button.">
   <meta property="og:url" content="https://nelsonkct.github.io/">
   <meta property="og:image" content="https://nelsonkct.github.io/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A large red button on a block of six layers, printed Interface, Services, Platform, Models, Kernels and Silicon.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Kuo Chien-Ting · Software Engineer">
-  <meta name="twitter:description" content="Software engineer studying AI Infrastructure at Columbia University. Previously shipped production systems at Garmin APAC B2B.">
-  <meta name="twitter:image" content="https://nelsonkct.github.io/assets/og.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <!-- Not needed for the first paint, so a slow font server cannot hold the page back. -->
+  <link rel="stylesheet" id="fonts" href="https://fonts.googleapis.com/css2?family=Special+Gothic+Expanded+One&family=Special+Gothic:wght@400..700&display=swap" media="print" onload="this.media = 'all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Special+Gothic+Expanded+One&family=Special+Gothic:wght@400..700&display=swap"></noscript>
   <link rel="stylesheet" href="css/style.css">
+  <noscript><style>#press-status, #trace, #copy { display: none; }</style></noscript>
+  <script type="importmap">
+    { "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.min.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"
+    } }
+  </script>
+  <link rel="modulepreload" href="js/press.js">
+  <link rel="modulepreload" href="js/experiments.js">
+  <link rel="modulepreload" href="js/data.js">
+  <link rel="modulepreload" href="js/stage/index.js">
+  <link rel="modulepreload" href="js/stage/layers.js">
+  <link rel="modulepreload" href="js/stage/parts.js">
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.min.js" crossorigin>
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.core.min.js" crossorigin>
+  <script type="module" src="js/main.js"></script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Nelson Kuo",
+      "alternateName": ["Chien-Ting Kuo", "郭建廷"],
+      "url": "https://nelsonkct.github.io/",
+      "image": "https://nelsonkct.github.io/assets/nelson.webp",
+      "affiliation": { "@type": "CollegeOrUniversity", "name": "Columbia University" },
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "National Central University" },
+      "sameAs": ["https://www.linkedin.com/in/chien-ting-kuo", "https://github.com/NelsonKCT"]
+    }
+  </script>
 </head>
-<body>
+<body data-stop="0">
+  <a class="skip" href="#experience">Skip to the timeline</a>
 
-  <!-- ============ NAV ============ -->
-  <button class="nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-drawer">
-    <span></span><span></span><span></span>
-  </button>
-  <div class="nav-overlay" hidden></div>
-  <aside class="nav-drawer" id="nav-drawer" aria-label="Site navigation">
-    <p class="nav-drawer-kicker">Menu</p>
-    <nav class="nav-links">
-      <a href="#top">Home</a>
-      <a href="#education">Education</a>
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <!-- Writing section hidden until there are real posts to show; see commented-out section below -->
-      <a href="#contact">Contact</a>
+  <header class="bar">
+    <a class="bar-name" href="#top">Nelson Kuo</a>
+    <nav aria-label="Main">
+      <a href="#experience">Timeline</a>
+      <a href="assets/resume.pdf">Resume</a>
+      <a class="roomy" href="https://github.com/NelsonKCT">GitHub</a>
+      <a href="mailto:ck3408@columbia.edu">Email</a>
     </nav>
-    <div class="nav-drawer-foot">
-      <a class="nav-resume" href="assets/resume.pdf" download="Kuo-Chien-Ting-Resume.pdf">Resume (PDF)</a>
-      <div class="nav-socials">
-        <a href="https://github.com/NelsonKCT" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://www.linkedin.com/in/chien-ting-kuo" target="_blank" rel="noopener">LinkedIn</a>
-      </div>
-    </div>
-  </aside>
-
-  <!-- ============ HERO ============ -->
-  <header class="hero" id="top">
-    <h1 class="hero-title">
-      <span class="hero-title-text">Kuo&nbsp;Chien-Ting</span>
-      <span class="hero-bar hero-bar-accent" aria-hidden="true"></span>
-      <span class="hero-bar hero-bar-main" aria-hidden="true"></span>
-    </h1>
-    <p class="hero-subtitle"><span class="hero-subtitle-text">Software Engineer &middot; AI Infrastructure &middot; New York</span></p>
-    <p class="hero-availability"><span class="availability-dot" aria-hidden="true"></span>Open to Summer 2027 SWE &amp; AI Infrastructure internships</p>
-    <a class="hero-scroll-hint" href="#education">Scroll<span class="hero-scroll-line" aria-hidden="true"></span></a>
   </header>
 
-  <!-- ============ EDUCATION ============ -->
-  <section class="section" id="education">
-    <div class="section-inner">
-      <h2 class="section-title reveal" data-roll>Education</h2>
-      <div class="education-grid">
-        <div class="education-entries">
-          <article class="edu-item reveal">
-            <p class="edu-dates">2026 &ndash; 2027 (Expected) &middot; New York, NY <span class="edu-now">Now</span></p>
-            <h3>Columbia University</h3>
-            <p class="edu-degree">M.S. in Artificial Intelligence &middot; AI Infrastructure track</p>
-          </article>
-          <article class="edu-item reveal">
-            <p class="edu-dates">2022 &ndash; 2026 &middot; Taoyuan, Taiwan</p>
-            <h3>National Central University</h3>
-            <p class="edu-degree">B.S. in Computer Science &amp; Information Engineering</p>
-            <p class="edu-notes">Presidential Award, top 5% of class &middot; Dean's Award, top 10% of class</p>
-          </article>
+  <canvas id="stage" aria-hidden="true"></canvas>
+
+  <main>
+    <section class="hero" id="top" data-stop="0">
+      <h1>What happens when you press this button?</h1>
+      <p class="lead">A classic interview question, answered with my own work, from screen to silicon.</p>
+      <div class="who">
+        <p class="who-ask">I'm <b>Nelson Kuo</b>, looking for a <b>Summer 2027 software engineering internship</b> in backend, platform or AI infrastructure.</p>
+        <p>M.S. student in AI at <a href="#kernels">Columbia</a>, graduating December 2027. Before that, a full year as a software engineering intern at <a href="#services">Garmin</a>.</p>
+        <p class="actions">
+          <a class="key" href="assets/resume.pdf">Resume</a>
+          <a class="key plain" href="mailto:ck3408@columbia.edu">Email me</a>
+        </p>
+        <p id="press-status" role="status">Go ahead, press it.</p>
+      </div>
+      <div class="window" role="img" aria-label="A large red button on a block made of six layers, printed Interface, Services, Platform, Models, Kernels and Silicon.">
+        <img class="still" src="assets/stills/0.webp" width="1400" height="1400" alt="" fetchpriority="high">
+      </div>
+    </section>
+
+    <button id="press" type="button" aria-label="Press the button" aria-describedby="press-status"></button>
+    <!-- One link lies on the sides of each layer of the block. -->
+    <nav id="layers" aria-label="Layers">
+      <a href="#projects">Interface</a>
+      <a href="#services">Services</a>
+      <a href="#platform">Platform</a>
+      <a href="#models">Models</a>
+      <a href="#kernels">Kernels</a>
+      <a href="#silicon">Silicon</a>
+    </nav>
+
+    <section class="layer" id="projects" data-stop="1" aria-labelledby="h-interface">
+      <div class="window" role="img" aria-label="The top layer, Interface, with the red button.">
+        <img class="still" src="assets/stills/1.webp" width="1400" height="1400" loading="lazy" alt="">
+      </div>
+      <div class="text">
+        <h2 id="h-interface">First, <span class="nb">the screen answers.</span></h2>
+        <p data-press-note>A press should land before you lift your finger. Here are three apps I built, two of them with a team.</p>
+        <ul class="works">
+          <li>
+            <h3>NCU App</h3>
+            <p>The campus app at National Central University (NCU) in Taiwan, built by students. I led development of its event features, from creating an event to managing it. React, TypeScript, Supabase. <a href="https://github.com/NCUAppTeam/NCU-App">Code</a></p>
+          </li>
+          <li>
+            <h3>Math Magician</h3>
+            <p>A card game that teaches math. I co-led the team of four and designed its architecture and adaptive question system. Unity and C#. <a href="https://youtu.be/QCVSIcKTRp8">Trailer</a> <a href="https://github.com/Cobra30621/MathQuestionGame">Code</a></p>
+          </li>
+          <li>
+            <h3>UnHinge</h3>
+            <p>A swipeable internship finder, built for my own search. It collects 2027 postings from public sources, removes the duplicates and ranks the rest by fit, with the reasons shown. React and TypeScript.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="layer" id="services" data-stop="2" aria-labelledby="h-services">
+      <div class="window" role="img" aria-label="The Services layer. Three gray blocks, each split in two, around one red block.">
+        <img class="still" src="assets/stills/2.webp" width="1400" height="1400" loading="lazy" alt="">
+      </div>
+      <div class="text">
+        <h2 id="h-services">Then <span class="nb">a service decides.</span></h2>
+        <p class="fact">Garmin, software engineering intern, July 2025 to June 2026</p>
+        <p class="big">I built a warranty rules engine from scratch.</p>
+        <p>It is the red block: rule management, simulation, single sign-on and internationalization, deployed through Jenkins, Kubernetes, Rancher and Vault.</p>
+        <p>The gray pairs are three legacy monoliths I helped modernize into Spring Boot backends and Vue.js frontends, including a move from Java 8 to 21 and wider JUnit coverage for payment services.</p>
+        <p>In all, I delivered 43 production tickets across 8 <span class="nb">Asia-Pacific</span> markets, on systems for warranty, point-of-sale, returns and after-sales operations.</p>
+      </div>
+    </section>
+
+    <section class="layer" id="platform" data-stop="3" aria-labelledby="h-platform">
+      <div class="window" role="img" aria-label="The Platform layer. Nine gray blocks joined by one red line.">
+        <img class="still" src="assets/stills/3.webp" width="1400" height="1400" loading="lazy" alt="">
+      </div>
+      <div class="text">
+        <h2 id="h-platform">Everything leaves a trace.</h2>
+        <p class="fact">Also at Garmin</p>
+        <p>I brought logs, traces and errors from 9+ services into one place, with Elasticsearch, Logstash, Kibana, OpenTelemetry and Sentry, so a problem can be followed from one service to the next.</p>
+        <div class="trace" id="trace">
+          <h3>Your press has a trace too</h3>
+          <ol>
+            <li>The page reacts <b></b><i></i></li>
+            <li>It waits for the next frame <b></b><i></i></li>
+            <li>The frame is handed over <b></b><i></i></li>
+            <li>It lights up your screen <b></b><i></i></li>
+          </ol>
+          <small>Press the red button, or the one below.</small>
+          <button class="key" type="button" id="trace-press">Press it now</button>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ============ EXPERIENCE ============ -->
-  <section class="section section-dark" id="experience">
-    <div class="section-inner">
-      <h2 class="section-title reveal" data-roll>Experience</h2>
-      <p class="section-lead reveal">Now studying AI Infrastructure at Columbia University in New York, after a year shipping production systems at Garmin as a computer science student at National Central University.</p>
+    <section class="layer" id="models" data-stop="4" aria-labelledby="h-models">
+      <div class="text">
+        <h2 id="h-models">Somewhere, a model makes the call.</h2>
+        <p>This one finds state-sponsored influence accounts in a country it was never trained on. It reads five kinds of behavior, and a gate skips the ones an account takes no part in.</p>
+      </div>
+      <div class="window" id="model-chart" role="img" aria-label="The Models layer. One column per country, from our baseline to this version: China 0.603 to 0.837, Iran 0.706 to 0.998, UAE 0.880 to 0.993, Cuba 0.856 to 0.888, Russia 0.836 to 1.000, Venezuela 0.768 to 0.998.">
+        <img class="still" src="assets/stills/4.webp" width="1400" height="1400" loading="lazy" alt="">
+      </div>
+      <div class="text">
+        <fieldset class="choice" id="model-choice" hidden>
+          <legend>How should it read the five kinds of behavior?</legend>
+          <label><input type="radio" name="model" value="merged"><span>In one graph</span></label>
+          <label><input type="radio" name="model" value="split"><span>Separately</span></label>
+          <label><input type="radio" name="model" value="gated" checked><span>Separately, with a gate</span></label>
+        </fieldset>
+        <div class="reading" aria-live="polite">
+          <p id="model-score">+0.177</p>
+          <p id="model-note">Average F1-macro, 0.952 against 0.775 for our baseline, and higher in all six countries. In the chart, gray is the baseline and red is the gain.</p>
+        </div>
+        <p class="credit">Each country was held out of training in turn. Every version was picked on validation labels from the held-out country, so trust the gaps more than the scores. It builds on IOHunter (AAAI 2025), which reports an average of 0.793 and still leads on Cuba. Unpublished manuscript with three <span class="nb">co-authors,</span> from a course project at NCU, 2026. I implemented the gated model, its ablations and the experiment runner. <a href="https://github.com/NelsonKCT/SMM_Final_Project">Code</a></p>
+        <p class="credit">At beBit TECH in 2024 I analyzed 1M+ purchase records, built a scikit-learn model that improved revenue-forecast accuracy by 22%, and developed a customer-service chatbot on Gemini.</p>
+      </div>
+    </section>
 
-      <ol class="timeline">
-        <li class="timeline-item reveal">
-          <p class="timeline-dates">Jul 2025 &ndash;<br>Jun 2026</p>
-          <div class="timeline-role">
-            <p class="timeline-label">Software Engineering Intern</p>
-            <h3><a href="https://www.garmin.com.tw/" target="_blank" rel="noopener">Garmin</a></h3>
-          </div>
-          <p class="timeline-summary">Full-stack on the APAC B2B team: 43 tickets shipped across 8 markets. Helped re-architect three legacy monoliths into Vue + Spring Boot services, and drove a Java 8&rarr;21 migration with centralized observability (ELK, OpenTelemetry, Sentry) across 9+ services.</p>
+    <section class="layer" id="kernels" data-stop="5" aria-labelledby="h-kernels">
+      <div class="text">
+        <h2 id="h-kernels">Underneath, kernels.</h2>
+        <p class="big">One pixel fewer, and my fastest tile became my slowest.</p>
+        <p>A 3×3 convolution in CUDA on a Tesla V100, first on 64×64 pixels, then on 65×63, which is one fewer. The small blocks are GPU threads. They launch in whole tiles, so the flat gray ones have no output to write.</p>
+      </div>
+      <div class="window" role="img" aria-label="The Kernels layer. A grid of small blocks, one per GPU thread, grouped in tiles. Threads with no output to write lie flat and gray.">
+        <img class="still" src="assets/stills/5.webp" width="1400" height="1400" loading="lazy" alt="">
+      </div>
+      <div class="text">
+        <fieldset class="choice" id="input-choice" hidden>
+          <legend>Image, width by height</legend>
+          <label><input type="radio" name="input" value="64x64"><span>64×64</span></label>
+          <label><input type="radio" name="input" value="63x65" checked><span>65×63</span></label>
+        </fieldset>
+        <fieldset class="choice bars" id="tile-choice" disabled>
+          <legend>Tile, width by height</legend>
+          <label style="--v: 0.823"><input type="radio" name="tile" value="8x8"><span>8×8</span><i></i><b>74.1 µs</b></label>
+          <label style="--v: 0.848"><input type="radio" name="tile" value="16x8"><span>16×8</span><i></i><b>76.3 µs</b></label>
+          <label style="--v: 0.869"><input type="radio" name="tile" value="16x16"><span>16×16</span><i></i><b>78.2 µs</b></label>
+          <label style="--v: 0.984"><input type="radio" name="tile" value="32x8" checked><span>32×8</span><i></i><b>88.6 µs</b></label>
+        </fieldset>
+        <p id="kernel-note" aria-live="polite">Slowest of four at 65×63, fastest at 64×64. The 65th column needs a tile of its own, so one thread in three has no output to write.</p>
+        <p class="credit">Median of 30 rounds. <span class="replay">The animation sketches one of 32 output channels. Its length is the measured time, slowed 24,000 times.</span> A two-person course project at Columbia, Fall 2026, split evenly. I led the tiled kernel, the benchmark runner and the formal measurements.</p>
+      </div>
+    </section>
+
+    <section class="layer" id="silicon" data-stop="6" aria-labelledby="h-silicon">
+      <div class="text">
+        <h2 id="h-silicon">And <span class="nb">under that,</span> silicon.</h2>
+        <p>For a solo course project at Columbia, Fall 2026, I took the course's baseline accelerator (FFN) for one of BERT's feed-forward layers and optimized it in SystemC. Then I used Columbia's ESP platform to build it into two complete systems with a LEON3 CPU on a <span class="nb">Virtex-7</span> FPGA.</p>
+      </div>
+      <div class="window" role="img" aria-label="The Silicon layer. A map of the chip's tiles, with the FFN accelerator in red.">
+        <img class="still" src="assets/stills/6.webp" width="1400" height="1400" loading="lazy" alt="">
+      </div>
+      <div class="text">
+        <fieldset class="choice" id="chip-choice" hidden>
+          <legend>Which system?</legend>
+          <label><input type="radio" name="chip" value="small"><span>Small</span></label>
+          <label><input type="radio" name="chip" value="fast" checked><span>Fast</span></label>
+        </fieldset>
+        <dl class="spec" id="chip-spec" aria-live="polite" aria-atomic="true">
+          <div><dt>Data width</dt><dd data-k="bits">9 bits</dd></div>
+          <div><dt>Test sentences correct</dt><dd data-k="correct">10 of 10</dd></div>
+          <div><dt>Cycles per inference<span id="chip-gain">, 3.0× fewer than small</span></dt><dd data-k="cycles">244 million</dd></div>
+          <div><dt>FPGA logic used (LUTs)</dt><dd data-k="share">47.6%</dd></div>
+        </dl>
+        <p class="credit">Red is the block I optimized, and it is in both systems. The fast one adds attention (ATTN) and element-wise (ELT) blocks that came with the course, so its lead is not mine alone. ESP supplies the rest.</p>
+      </div>
+    </section>
+
+    <section class="history" id="experience" aria-labelledby="h-history">
+      <h2 id="h-history">And back up, by date.</h2>
+      <div class="dates">
+      <p class="years" aria-hidden="true"><span style="--at:4">2023</span><span style="--at:16">2024</span><span style="--at:28">2025</span><span style="--at:40">2026</span><span style="--at:52">2027</span></p>
+      <ol class="spans">
+        <li class="open" style="--from:57;--to:60">
+          <i></i>
+          <h3>Next internship</h3>
+          <p>Open. <a href="#contact">It could be your team.</a></p>
+          <p>Summer 2027</p>
         </li>
-        <li class="timeline-item reveal">
-          <p class="timeline-dates">Jul 2024 &ndash;<br>Aug 2024</p>
-          <div class="timeline-role">
-            <p class="timeline-label">Engineering Intern</p>
-            <h3><a href="https://www.bebit-tech.com/" target="_blank" rel="noopener">beBit TECH</a></h3>
-          </div>
-          <p class="timeline-summary">Analyzed a million-plus purchase records with pandas; built a scikit-learn revenue model that improved forecasting accuracy by 22%, and an AI customer-service chatbot on Gemini.</p>
+        <li style="--from:47;--to:64">
+          <i></i>
+          <h3>Columbia University, New York</h3>
+          <p>M.S. in Artificial Intelligence, AI Infrastructure concentration. Heterogeneous Computing (GPU/CUDA), Machine Learning, System-on-Chip Platforms.</p>
+          <p>Aug 2026 to Dec 2027, expected</p>
         </li>
-        <li class="timeline-item reveal">
-          <p class="timeline-dates">Jul 2023 &ndash;<br>Jun 2025</p>
-          <div class="timeline-role">
-            <p class="timeline-label">Research Assistant</p>
-            <h3><a href="https://emath.math.ncu.edu.tw/e_school/" target="_blank" rel="noopener">NCU Mathematics</a></h3>
-          </div>
-          <p class="timeline-summary">Co-led a four-person team building an educational math game in Unity, with AI that generates problems tuned to each student's skill level.</p>
+        <li style="--from:34;--to:46">
+          <i></i>
+          <h3>Garmin, Software Engineering Intern</h3>
+          <p>Services, observability and a rules engine, in New Taipei City.</p>
+          <p>Jul 2025 to Jun 2026</p>
+        </li>
+        <li style="--from:22;--to:24">
+          <i></i>
+          <h3>beBit TECH, Engineering Intern</h3>
+          <p>Revenue forecasting and a customer-service chatbot, in Taipei.</p>
+          <p>Jul to Aug 2024</p>
+        </li>
+        <li style="--from:10;--to:34">
+          <i></i>
+          <h3>NCU Department of Mathematics, Research Assistant</h3>
+          <p>Co-led the team of four that built Math Magician.</p>
+          <p>Jul 2023 to Jun 2025</p>
+        </li>
+        <li style="--from:6;--to:37">
+          <i></i>
+          <h3>NCU App</h3>
+          <p>Led development of the campus app's event features.</p>
+          <p>Mar 2023 to Sep 2025</p>
+        </li>
+        <li style="--from:0;--to:46">
+          <i></i>
+          <h3>National Central University, Taiwan</h3>
+          <p>B.S. in Computer Science and Information Engineering. GPA 3.76/4.3. Presidential Award (top 5%), Dean's Award (top 10%).</p>
+          <p>Sep 2022 to Jun 2026</p>
         </li>
       </ol>
-    </div>
-  </section>
-
-  <!-- ============ PROJECTS ============ -->
-  <section class="section" id="projects">
-    <div class="section-inner">
-      <div class="projects-header">
-        <h2 class="section-title reveal" data-roll>Projects</h2>
-        <span class="projects-count" aria-hidden="true">02</span>
       </div>
+      <dl class="tools">
+        <div><dt>Languages</dt><dd>Java, Python, TypeScript, JavaScript, SQL, C, C++, C#</dd></div>
+        <div><dt>Backend and infrastructure</dt><dd>Spring Boot, Node.js, REST APIs, Kubernetes, Docker, Jenkins, Rancher, Maven, Vault, JUnit</dd></div>
+        <div><dt>Observability and data</dt><dd>OpenTelemetry, ELK, Sentry, Redis, MySQL, Oracle, Supabase, Apache Airflow, pandas, scikit-learn</dd></div>
+        <div><dt>Frontend</dt><dd>Vue.js, React, Tailwind CSS</dd></div>
+      </dl>
+    </section>
 
-      <ol class="projects-list">
-        <li class="project reveal">
-          <span class="project-number" aria-hidden="true">01</span>
-          <div class="project-main">
-            <h3><a href="https://github.com/NCUAppTeam/NCU-App" target="_blank" rel="noopener">NCU APP</a></h3>
-            <p class="project-meta">Full-Stack Product &middot; Mar 2023 &ndash; Oct 2025</p>
-            <p class="project-summary">Student-led campus app that streamlines access to university services and events. Led the event creation and management features.</p>
-            <dl class="project-stack">
-              <div><dt>Frontend</dt><dd>React, TypeScript, Tailwind</dd></div>
-              <div><dt>Backend</dt><dd>Supabase</dd></div>
-              <div><dt>Platforms</dt><dd>Docker</dd></div>
-            </dl>
-          </div>
-        </li>
-        <li class="project reveal">
-          <span class="project-number" aria-hidden="true">02</span>
-          <div class="project-main">
-            <h3><a href="https://github.com/Cobra30621/MathQuestionGame" target="_blank" rel="noopener">Math Magician</a></h3>
-            <p class="project-meta">Educational Game &middot; 2023 &ndash; 2025</p>
-            <p class="project-summary">Adaptive math game for elementary students; AI generates problems tuned to each player's skill. Built with a planner, an artist, and programmers.</p>
-            <dl class="project-stack">
-              <div><dt>Engine</dt><dd>Unity, C#</dd></div>
-              <div><dt>AI</dt><dd>Dynamic problem generation</dd></div>
-            </dl>
-          </div>
-        </li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- ============ SKILLS ============ -->
-  <section class="section section-dark" id="skills">
-    <div class="section-inner">
-      <h2 class="section-title reveal" data-roll>Skills</h2>
-      <div class="skills-groups">
-        <div class="skills-group reveal">
-          <h3 class="skills-group-label">Languages</h3>
-          <ul class="skills-list">
-            <li><img class="skill-icon" src="assets/icons/java.svg" alt="" loading="lazy">Java</li>
-            <li><img class="skill-icon" src="assets/icons/typescript.svg" alt="" loading="lazy">TypeScript</li>
-            <li><img class="skill-icon" src="assets/icons/python.svg" alt="" loading="lazy">Python</li>
-            <li><img class="skill-icon" src="assets/icons/javascript.svg" alt="" loading="lazy">JavaScript</li>
-            <li><img class="skill-icon" src="assets/icons/cplusplus.svg" alt="" loading="lazy">C / C++</li>
-            <li><img class="skill-icon" src="assets/icons/csharp.svg" alt="" loading="lazy">C#</li>
-            <li><img class="skill-icon" src="assets/icons/postgresql.svg" alt="" loading="lazy">SQL</li>
-            <li><img class="skill-icon" src="assets/icons/html5.svg" alt="" loading="lazy">HTML / CSS</li>
-          </ul>
-        </div>
-        <div class="skills-group reveal">
-          <h3 class="skills-group-label">Frameworks</h3>
-          <ul class="skills-list">
-            <li><img class="skill-icon" src="assets/icons/spring.svg" alt="" loading="lazy">Spring Boot 3</li>
-            <li><img class="skill-icon" src="assets/icons/vuejs.svg" alt="" loading="lazy">Vue (Pinia)</li>
-            <li><img class="skill-icon" src="assets/icons/react.svg" alt="" loading="lazy">React</li>
-            <li><img class="skill-icon" src="assets/icons/nodejs.svg" alt="" loading="lazy">Node.js</li>
-            <li><img class="skill-icon icon-invert" src="assets/icons/unity.svg" alt="" loading="lazy">Unity</li>
-            <li><img class="skill-icon" src="assets/icons/tailwindcss.svg" alt="" loading="lazy">Tailwind CSS</li>
-          </ul>
-        </div>
-        <div class="skills-group reveal">
-          <h3 class="skills-group-label">Infrastructure &amp; Data</h3>
-          <ul class="skills-list">
-            <li><img class="skill-icon" src="assets/icons/kubernetes.svg" alt="" loading="lazy">Kubernetes</li>
-            <li><img class="skill-icon" src="assets/icons/jenkins.svg" alt="" loading="lazy">Jenkins</li>
-            <li><img class="skill-icon" src="assets/icons/docker.svg" alt="" loading="lazy">Docker</li>
-            <li><img class="skill-icon" src="assets/icons/elasticsearch.svg" alt="" loading="lazy">ELK</li>
-            <li><img class="skill-icon" src="assets/icons/opentelemetry.svg" alt="" loading="lazy">OpenTelemetry</li>
-            <li><img class="skill-icon" src="assets/icons/sentry.svg" alt="" loading="lazy">Sentry</li>
-            <li><img class="skill-icon" src="assets/icons/redis.svg" alt="" loading="lazy">Redis</li>
-            <li><img class="skill-icon" src="assets/icons/apacheairflow.svg" alt="" loading="lazy">Airflow</li>
-            <li><img class="skill-icon" src="assets/icons/scikitlearn.svg" alt="" loading="lazy">scikit-learn</li>
-          </ul>
-        </div>
+    <section class="contact" id="contact" data-stop="7" aria-labelledby="h-contact">
+      <div class="closing">
+        <h2 id="h-contact">Next question?</h2>
+        <p class="lead">I'm looking for a Summer 2027 software engineering internship in backend, platform or AI infrastructure. This time, the button writes to me.</p>
+        <p class="address"><a href="mailto:ck3408@columbia.edu">ck3408@columbia.edu</a> <button class="key plain" type="button" id="copy" aria-live="polite">Copy</button></p>
+        <p class="links"><a href="assets/resume.pdf">Resume</a> <a href="https://www.linkedin.com/in/chien-ting-kuo">LinkedIn</a> <a href="https://github.com/NelsonKCT">GitHub</a></p>
       </div>
-    </div>
-  </section>
-
-  <!-- ============ WRITING ============
-       Section removed for now; add it back once there are real posts to
-       link. Reuse the .writing-list / .writing-item / .article-* styles
-       in css/style.css (see DESIGN.md) and drop new pages in writing/.
-  ============================================= -->
-
-  <!-- ============ CONTACT ============ -->
-  <section class="section section-dark" id="contact">
-    <div class="section-inner contact-inner">
-      <div class="contact-grid">
-        <div class="contact-copy">
-          <h2 class="contact-title reveal">Let's build<br>something.</h2>
-          <div class="contact-actions reveal">
-            <a class="button button-solid copy-email" href="mailto:nelsonkuo0430@gmail.com" data-email="nelsonkuo0430@gmail.com"><span>Email me</span></a>
-            <a class="button" href="assets/resume.pdf" download="Kuo-Chien-Ting-Resume.pdf">Resume</a>
-            <a class="button" href="https://github.com/NelsonKCT" target="_blank" rel="noopener">GitHub</a>
-            <a class="button" href="https://www.linkedin.com/in/chien-ting-kuo-4a348b316" target="_blank" rel="noopener">LinkedIn</a>
-          </div>
-        </div>
-        <figure class="contact-photo reveal">
-          <img src="assets/nelson.jpg" alt="Portrait of Kuo, Chien-Ting" width="413" height="531" loading="lazy">
-          <figcaption>Kuo, Chien-Ting &middot; 郭建廷</figcaption>
-        </figure>
-      </div>
-      <p class="contact-fine">&copy; 2026 Kuo, Chien-Ting &middot; New York, NY</p>
-    </div>
-  </section>
-
-<script src="js/main.js"></script>
+      <a class="window" href="mailto:ck3408@columbia.edu" tabindex="-1" aria-hidden="true"><img class="still" src="assets/stills/0.webp" width="1400" height="1400" loading="lazy" alt=""></a>
+      <footer>
+        <span class="face"><img src="assets/nelson.webp" width="252" height="324" loading="lazy" alt="Portrait of Nelson Kuo"></span>
+        <p>Nelson Kuo, 郭建廷<br>New York</p>
+      </footer>
+    </section>
+  </main>
 </body>
 </html>

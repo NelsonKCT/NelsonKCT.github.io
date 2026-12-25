@@ -5,15 +5,20 @@
 .claude/
 
 # internal design + working docs (not for public site)
-PRODUCT.md
-DESIGN.md
-Garmin Contribution Log.md
+/*.md
+!/README.md
 
 # design inspiration references (third-party)
 references/
 
-# duplicate of assets/nelson.jpg (site uses the one in assets/)
+# original portrait (site uses assets/nelson.webp)
 /Nelson.jpg
 
 # duplicate of assets/resume.pdf (site links assets/resume.pdf)
 /Resume.pdf
+
+# earlier versions of the site, kept locally
+archive/
+
+# local script that redraws the stills, social image and icons
+tools/
