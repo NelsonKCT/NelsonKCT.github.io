@@ -45,6 +45,7 @@ body[data-stop='6'] { --bg: #08080a; --ink: #ffffff; }
 h1, h2, h3, p, ul, ol, dl, dd, fieldset { margin: 0; padding: 0; }
 ul, ol { list-style: none; }
 p, dd { text-wrap: pretty; }   /* no last line of a single word */
+#press-status, footer p { text-wrap: wrap; }   /* these boxes are as wide as their text, and Safari would break it too early */
 fieldset { border: 0; min-width: 0; }
 img { display: block; max-width: 100%; height: auto; }
 [hidden] { display: none !important; }
