@@ -6,7 +6,7 @@ const $ = (id) => document.getElementById(id);
 const chosen = (name) => document.querySelector(`input[name="${name}"]:checked`).value;
 // Text that stays the same is left alone, so that screen readers do not read it out.
 const write = (el, text) => { if (el.textContent !== text) el.textContent = text; };
-const PLACES = ['Fastest', 'Second', 'Third', 'Slowest'];
+const PLACES = ['Fastest', 'Second fastest', 'Third fastest', 'Slowest'];
 const IMAGES = { '64x64': '64×64', '63x65': '65×63' };   // data.js is height by width, the page is width by height
 
 export function initExperiments() {
@@ -35,7 +35,7 @@ export function initExperiments() {
     const here = PLACES[place(input, tile)], there = PLACES[place(other, tile)];
     const rank = here === there ? `${here} of four on both images.` : `${here} of four at ${IMAGES[input]}, ${there.toLowerCase()} at ${IMAGES[other]}.`;
     const { idle, tw } = threads(input, tile);
-    if (idle) return `${rank} The 65th column needs a tile of its own, so one thread in ${{ 8: 'nine', 16: 'five', 32: 'three' }[tw]} has no output to write.`;
+    if (idle) return `${rank} The 65th column needs tiles of its own, so one thread in ${{ 8: 'nine', 16: 'five', 32: 'three' }[tw]} has no output to write.`;
     if (tile === '32x8') return 'Fastest of four at 64×64 by only 0.2 µs, slowest at 65×63. Two tiles cover the 64 columns exactly, so every thread has output to write.';
     if (tile === '8x8') return `${rank} Every thread has output to write, so wasted threads are not the whole story. That is why I measure.`;
     return `${rank} Every thread has output to write.`;

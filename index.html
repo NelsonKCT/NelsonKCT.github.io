@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nelson Kuo, looking for a Summer 2027 software engineering internship</title>
-  <meta name="description" content="M.S. student in AI at Columbia, after a full year as a software engineering intern at Garmin. Looking for a Summer 2027 software engineering internship in backend, platform or AI infrastructure.">
+  <meta name="description" content="Looking for a Summer 2027 software engineering internship. M.S. student in AI at Columbia, after a full year as a software engineering intern at Garmin. Backend, platform and AI infrastructure.">
   <link rel="canonical" href="https://nelsonkct.github.io/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
@@ -16,7 +16,7 @@
   <meta property="og:image" content="https://nelsonkct.github.io/assets/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="A large red button on a block of six layers, printed Interface, Services, Platform, Models, Kernels and Silicon.">
+  <meta property="og:image:alt" content="A large red button on a block of six layers, labeled Interface, Services, Platform, Models, Kernels and Silicon.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -37,8 +37,8 @@
   <link rel="modulepreload" href="js/stage/index.js">
   <link rel="modulepreload" href="js/stage/layers.js">
   <link rel="modulepreload" href="js/stage/parts.js">
-  <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.min.js" crossorigin>
-  <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.core.min.js" crossorigin>
+  <!-- three.js is not preloaded: on a slow line it would hold back the picture of the button. -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <script type="module" src="js/main.js"></script>
   <script type="application/ld+json">
     {
@@ -75,14 +75,14 @@
       <p class="lead">A classic interview question, answered with my own work, from screen to silicon.</p>
       <div class="who">
         <p class="who-ask">I'm <b>Nelson Kuo</b>, looking for a <b>Summer 2027 software engineering internship</b> in backend, platform or AI infrastructure.</p>
-        <p>M.S. student in AI at <a href="#kernels">Columbia</a>, graduating December 2027. Before that, a full year as a software engineering intern at <a href="#services">Garmin</a>.</p>
+        <p>M.S. student in AI at <a href="#kernels">Columbia</a>, graduating December 2027. Before Columbia, a full year as a software engineering intern at <a href="#services">Garmin</a>.</p>
         <p class="actions">
           <a class="key" href="assets/resume.pdf">Resume</a>
           <a class="key plain" href="mailto:ck3408@columbia.edu">Email me</a>
         </p>
         <p id="press-status" role="status">Go ahead, press it.</p>
       </div>
-      <div class="window" role="img" aria-label="A large red button on a block made of six layers, printed Interface, Services, Platform, Models, Kernels and Silicon.">
+      <div class="window" role="img" aria-label="A large red button on a block made of six layers, labeled Interface, Services, Platform, Models, Kernels and Silicon.">
         <img class="still" src="assets/stills/0.webp" width="1400" height="1400" alt="" fetchpriority="high">
       </div>
     </section>
@@ -112,7 +112,7 @@
           </li>
           <li>
             <h3>Math Magician</h3>
-            <p>A card game that teaches math. I co-led the team of four and designed its architecture and adaptive question system. Unity and C#. <a href="https://youtu.be/QCVSIcKTRp8">Trailer</a> <a href="https://github.com/Cobra30621/MathQuestionGame">Code</a></p>
+            <p>A card game that teaches math. I co-led the team of four and designed the game's architecture and adaptive question system. Unity and C#. <a href="https://youtu.be/QCVSIcKTRp8">Trailer</a> <a href="https://github.com/Cobra30621/MathQuestionGame">Code</a></p>
           </li>
           <li>
             <h3>UnHinge</h3>
@@ -177,7 +177,7 @@
           <p id="model-score">+0.177</p>
           <p id="model-note">Average F1-macro, 0.952 against 0.775 for our baseline, and higher in all six countries. In the chart, gray is the baseline and red is the gain.</p>
         </div>
-        <p class="credit">Each country was held out of training in turn. Every version was picked on validation labels from the held-out country, so trust the gaps more than the scores. It builds on IOHunter (AAAI 2025), which reports an average of 0.793 and still leads on Cuba. Unpublished manuscript with three <span class="nb">co-authors,</span> from a course project at NCU, 2026. I implemented the gated model, its ablations and the experiment runner. <a href="https://github.com/NelsonKCT/SMM_Final_Project">Code</a></p>
+        <p class="credit">Each country was held out of training in turn. Every version was picked on validation labels from the held-out country, so trust the gaps more than the scores. The model builds on IOHunter (AAAI 2025), whose reported scores average 0.793 and which still leads on Cuba. Unpublished manuscript with three <span class="nb">co-authors,</span> from a course project at NCU, 2026. I implemented the gated model, its ablations and the experiment runner. <a href="https://github.com/NelsonKCT/SMM_Final_Project">Code</a></p>
         <p class="credit">At beBit TECH in 2024 I analyzed 1M+ purchase records, built a scikit-learn model that improved revenue-forecast accuracy by 22%, and developed a customer-service chatbot on Gemini.</p>
       </div>
     </section>
@@ -204,7 +204,7 @@
           <label style="--v: 0.869"><input type="radio" name="tile" value="16x16"><span>16×16</span><i></i><b>78.2 µs</b></label>
           <label style="--v: 0.984"><input type="radio" name="tile" value="32x8" checked><span>32×8</span><i></i><b>88.6 µs</b></label>
         </fieldset>
-        <p id="kernel-note" aria-live="polite">Slowest of four at 65×63, fastest at 64×64. The 65th column needs a tile of its own, so one thread in three has no output to write.</p>
+        <p id="kernel-note" aria-live="polite">Slowest of four at 65×63, fastest at 64×64. The 65th column needs tiles of its own, so one thread in three has no output to write.</p>
         <p class="credit">Median of 30 rounds. <span class="replay">The animation sketches one of 32 output channels. Its length is the measured time, slowed 24,000 times.</span> A two-person course project at Columbia, Fall 2026, split evenly. I led the tiled kernel, the benchmark runner and the formal measurements.</p>
       </div>
     </section>
@@ -226,7 +226,7 @@
         <dl class="spec" id="chip-spec" aria-live="polite" aria-atomic="true">
           <div><dt>Data width</dt><dd data-k="bits">9 bits</dd></div>
           <div><dt>Test sentences correct</dt><dd data-k="correct">10 of 10</dd></div>
-          <div><dt>Cycles per inference<span id="chip-gain">, 3.0× fewer than small</span></dt><dd data-k="cycles">244 million</dd></div>
+          <div><dt>Cycles per inference<span id="chip-gain">, 3.0× fewer than Small</span></dt><dd data-k="cycles">244 million</dd></div>
           <div><dt>FPGA logic used (LUTs)</dt><dd data-k="share">47.6%</dd></div>
         </dl>
         <p class="credit">Red is the block I optimized, and it is in both systems. The fast one adds attention (ATTN) and element-wise (ELT) blocks that came with the course, so its lead is not mine alone. ESP supplies the rest.</p>
@@ -247,7 +247,7 @@
         <li style="--from:47;--to:64">
           <i></i>
           <h3>Columbia University, New York</h3>
-          <p>M.S. in Artificial Intelligence, AI Infrastructure concentration. Heterogeneous Computing (GPU/CUDA), Machine Learning, System-on-Chip Platforms.</p>
+          <p>M.S. in Artificial Intelligence, AI Infrastructure concentration. Courses: Heterogeneous Computing (GPU/CUDA), Machine Learning, <span class="nb">System-on-Chip Platforms.</span></p>
           <p>Aug 2026 to Dec 2027, expected</p>
         </li>
         <li style="--from:34;--to:46">

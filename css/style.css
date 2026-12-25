@@ -3,9 +3,14 @@
 @property --bg { syntax: '<color>'; inherits: true; initial-value: #ffffff; }
 @property --ink { syntax: '<color>'; inherits: true; initial-value: #0b0b0c; }
 
+/* Arial as wide as the web fonts. It breaks nearly every line where they will, so little moves when they arrive. */
+@font-face { font-family: 'Wide Arial'; src: local('Arial Bold'), local('Arial-BoldMT'); size-adjust: 122%; }
+@font-face { font-family: 'Slim Arial'; src: local('Arial'), local('ArialMT'); size-adjust: 95%; }
+@font-face { font-family: 'Slim Arial'; font-weight: 600 700; src: local('Arial Bold'), local('Arial-BoldMT'); size-adjust: 95%; }
+
 :root {
-  --plate: 'Special Gothic Expanded One', 'Arial Black', sans-serif;   /* lettering, as on the slabs */
-  --text: 'Special Gothic', 'Helvetica Neue', Arial, sans-serif;
+  --plate: 'Special Gothic Expanded One', 'Arial Black', 'Wide Arial', sans-serif;   /* lettering, as on the slabs; iPhones have no Arial Black */
+  --text: 'Special Gothic', 'Slim Arial', Arial, sans-serif;
   --gutter: clamp(20px, 4.4vw, 72px);
   --bar: 68px;
   --column: min(37rem, 41.5vw);   /* text beside the block, on wide windows */
@@ -39,6 +44,7 @@ body[data-stop='6'] { --bg: #08080a; --ink: #ffffff; }
 
 h1, h2, h3, p, ul, ol, dl, dd, fieldset { margin: 0; padding: 0; }
 ul, ol { list-style: none; }
+p, dd { text-wrap: pretty; }   /* no last line of a single word */
 fieldset { border: 0; min-width: 0; }
 img { display: block; max-width: 100%; height: auto; }
 [hidden] { display: none !important; }
@@ -99,7 +105,7 @@ html:not(.stage-on) #press:active { background: rgb(0 0 0 / 0.2); }
 .bar nav a { font-weight: 600; text-decoration: none; padding-block: 12px; }
 .bar nav a:hover { text-decoration: underline; }
 
-main { position: relative; overflow-x: clip; }
+main { position: relative; overflow: clip; }   /* the last picture box is taller than its section, and must not make the page longer */
 main > section { position: relative; z-index: 2; pointer-events: none; }
 main > section > *, .who > :not(#press-status) { pointer-events: auto; }
 .hero .who { pointer-events: none; }
@@ -109,7 +115,7 @@ main > section > *, .who > :not(#press-status) { pointer-events: auto; }
 .hero { min-height: 100svh; padding: calc(var(--bar) + 12px) var(--gutter) clamp(24px, 5vh, 56px); display: flex; flex-direction: column; }
 .hero .lead { margin-top: clamp(12px, 2.4vh, 28px); }
 .who { margin-top: auto; padding-top: 28px; max-width: 33rem; }
-.who-ask { font-size: clamp(1.1875rem, 1.05rem + 0.55vw, 1.5rem); line-height: 1.32; margin-bottom: 10px; text-wrap: pretty; }
+.who-ask { font-size: clamp(1.1875rem, 1.05rem + 0.55vw, 1.5rem); line-height: 1.32; margin-bottom: 10px; }
 .who p a { padding-block: 4px; }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
 #press-status { font-weight: 600; line-height: 1.3; white-space: pre-line; transition: opacity 0.2s linear; }
@@ -274,6 +280,7 @@ html:not(.stage-on) .replay { display: none; }
   :root { --bar: 56px; --block: min(116vw, 60lvh); --slab: min(98vw, 58lvh); }
   /* one line, also at 320 px, with larger text or in another language */
   .bar-name { font-size: min(4.4vw, 1.0625rem); }
+  .bar :focus-visible { outline-offset: 0; }   /* the bar is low here, and the ring must not leave the window */
   .bar nav a { font-size: min(4.4vw, 1.0625rem); white-space: nowrap; }
   h1 { font-size: clamp(1.8rem, 9.4vw, 3.2rem); }
   h2 { font-size: min(clamp(1.45rem, 7.3vw, 3rem), 11vw); }
